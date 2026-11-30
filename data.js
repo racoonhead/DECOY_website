@@ -308,7 +308,7 @@ const PRODUCTS = {
     hp: "16 HP",
     serial: "DD-AU01 // AUD.IN.01",
     status: { cs: "Schéma + panel + firmware", en: "Schematic + panel + firmware" },
-    image: "assets/products/the-in/preview.png?v=20261117q",
+    image: "assets/products/the-in/preview.png?v=20261130r21",
     tagline: {
       cs: "Jediný vstup, co kdy budeš potřebovat.",
       en: "The only input you'll ever need.",
@@ -402,7 +402,7 @@ const PRODUCTS = {
       S("Odběr +12 V / −12 V", "Current draw +12 V / −12 V", "—", "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/the-in/preview.png?v=20261117q", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
+      { src: "assets/products/the-in/preview.png?v=20261130r21", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
     ],
     related: ["the-out", "dmx-out"],
   },
@@ -413,7 +413,7 @@ const PRODUCTS = {
     hp: "20 HP",
     serial: "DD-AU02 // REV 2.0",
     status: { cs: "Schéma + panel + firmware", en: "Schematic + panel + firmware" },
-    image: "assets/products/the-out/preview.png",
+    image: "assets/products/the-out/preview.png?v=20261130r21",
     tagline: {
       cs: "Jediný výstup, co kdy budeš potřebovat.",
       en: "The only output you'll ever need.",
@@ -507,7 +507,7 @@ const PRODUCTS = {
       S("Odběr +12 V / −12 V", "Current draw +12 V / −12 V", "—", "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/the-out/preview.png", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
+      { src: "assets/products/the-out/preview.png?v=20261130r21", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
     ],
     related: ["the-in", "elements-v04"],
   },
@@ -518,7 +518,7 @@ const PRODUCTS = {
     hp: "34 HP",
     serial: "DD-EL04 // REV 0.4",
     status: { cs: "Panel v0.4 + firmware", en: "Panel v0.4 + firmware" },
-    image: "assets/products/elements-v04/split_panels_preview.png",
+    image: "assets/products/elements-v04/split_panels_preview.png?v=20261130r21",
     tagline: {
       cs: "Modální syntezátor s fyzikálním modelováním — 2× Exciter, 8× Resonator, 480 MHz DSP.",
       en: "Modal physical modeling synthesizer — 2× Exciter, 8× Resonator, 480 MHz DSP.",
@@ -667,9 +667,9 @@ const PRODUCTS = {
       en: "Based on Mutable Instruments Elements (Émilie Gillet, CC-BY-SA 3.0) — DECØY DEVICES v0.4.",
     },
     gallery: [
-      { src: "assets/products/elements-v04/split_panels_preview.png", cap: { cs: "Čelní panel v0.4 (černý Exciter + bílý Resonator)", en: "Front panel v0.4 (black Exciter + white Resonator)" } },
-      { src: "assets/products/elements-v04/Exciter_preview.png", cap: { cs: "Exciter panel (20 HP, černá)", en: "Exciter panel (20 HP, black)" } },
-      { src: "assets/products/elements-v04/Resonator_preview.png", cap: { cs: "Resonator panel (14 HP, bílá)", en: "Resonator panel (14 HP, white)" } },
+      { src: "assets/products/elements-v04/split_panels_preview.png?v=20261130r21", cap: { cs: "Čelní panel v0.4 (černý Exciter + bílý Resonator)", en: "Front panel v0.4 (black Exciter + white Resonator)" } },
+      { src: "assets/products/elements-v04/Exciter_preview.png?v=20261130r21", cap: { cs: "Exciter panel (20 HP, černá)", en: "Exciter panel (20 HP, black)" } },
+      { src: "assets/products/elements-v04/Resonator_preview.png?v=20261130r21", cap: { cs: "Resonator panel (14 HP, bílá)", en: "Resonator panel (14 HP, white)" } },
     ],
     related: ["the-in", "the-out", "cue-frames"],
   },
@@ -681,7 +681,7 @@ const PRODUCTS = {
     hp: "12 HP",
     serial: "DD-LX04 // LUX.4CH.DMX512",
     status: { cs: "Schéma + PCB + panel", en: "Schematic + PCB + panel" },
-    image: "assets/products/dmx-out/preview.png",
+    image: "assets/products/dmx-out/preview.png?v=20261130r21",
     tagline: {
       cs: "Z napětí světlo. 512 kanálů jedním XLR.",
       en: "Voltage into light. 512 channels over one XLR.",
@@ -771,7 +771,7 @@ const PRODUCTS = {
       S("Odběr +12 V", "Current draw +12 V", "—", "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/dmx-out/preview.png", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
+      { src: "assets/products/dmx-out/preview.png?v=20261130r21", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
       { src: "assets/diagrams/dmx-out-pipeline.svg?v=20261117g", cap: { cs: "Převod CV na DMX512-A", en: "CV-to-DMX512-A pipeline" } },
     ],
     related: ["patchbay-8ch", "cue-frames", "lux-core"],
@@ -783,7 +783,7 @@ const PRODUCTS = {
     hp: "8 HP",
     serial: "DD-LX05 // LUX.8CH.CV",
     status: { cs: "Schéma + PCB + 8 HP panel", en: "Schematic + PCB + 8 HP panel" },
-    image: "assets/products/patchbay-8ch/preview.png",
+    image: "assets/products/patchbay-8ch/preview.png?v=20261130r21",
     tagline: {
       cs: "Osm CV kanálů a jeden master fader do jednoho síťového kabelu.",
       en: "Eight CV channels and one master fader into a single network cable.",
@@ -862,7 +862,7 @@ const PRODUCTS = {
       S("Odběr +12 V / −12 V", "Current draw +12 V / −12 V", "—", "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/patchbay-8ch/preview.png", cap: { cs: "Čelní panel 8 HP — náhled", en: "8 HP front panel — preview" } },
+      { src: "assets/products/patchbay-8ch/preview.png?v=20261130r21", cap: { cs: "Čelní panel 8 HP — náhled", en: "8 HP front panel — preview" } },
     ],
     related: ["dmx-out", "patchbay-16ch", "lux-core", "cue-frames"],
   },
@@ -873,7 +873,7 @@ const PRODUCTS = {
     hp: "12 HP",
     serial: "DD-LX06 // LUX.16CH.CV",
     status: { cs: "Rozpracováno (8+8 ch + 12 HP panel)", en: "Work in progress (16 ch + 12 HP panel)" },
-    image: "assets/products/patchbay-16ch/preview.png",
+    image: "assets/products/patchbay-16ch/preview.png?v=20261130r21",
     tagline: {
       cs: "Šestnáct CV kanálů a master fader po jediném Cat5/Cat6 kabelu.",
       en: "Sixteen CV channels and a master fader down a single Cat5/Cat6 cable.",
@@ -952,7 +952,7 @@ const PRODUCTS = {
       S("Stav návrhu", "Design status", { cs: "Rozpracováno — návrh PCB před finální revizí", en: "Work in progress — PCB prior to final audit" }, "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/patchbay-16ch/preview.png", cap: { cs: "Čelní panel 12 HP — náhled", en: "12 HP front panel — preview" } },
+      { src: "assets/products/patchbay-16ch/preview.png?v=20261130r21", cap: { cs: "Čelní panel 12 HP — náhled", en: "12 HP front panel — preview" } },
     ],
     related: ["patchbay-8ch", "dmx-out", "lux-core"],
   },
@@ -963,7 +963,7 @@ const PRODUCTS = {
     hp: "14 HP",
     serial: "DD-LC01 // LUX-CORE-H7",
     status: { cs: "Koncept + panel", en: "Concept + panel" },
-    image: "assets/products/lux-core/preview.png",
+    image: "assets/products/lux-core/preview.png?v=20261130r21",
     tagline: {
       cs: "Looper pro světlo. Nahraj, zpomal, otoč.",
       en: "A looper for light. Record, slow down, reverse.",
@@ -1049,7 +1049,7 @@ const PRODUCTS = {
       S("Odběr +12 V / −12 V", "Current draw +12 V / −12 V", "—", "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/lux-core/preview.png", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
+      { src: "assets/products/lux-core/preview.png?v=20261130r21", cap: { cs: "Čelní panel — náhled", en: "Front panel — preview" } },
     ],
     related: ["patchbay-8ch", "dmx-out", "cue-frames"],
   },
@@ -1061,11 +1061,11 @@ const PRODUCTS = {
     hp: "22 HP",
     serial: "DD-CF01 // 8CH.DAC",
     status: { cs: "Schéma + 22 HP panel (LUX / AUD)", en: "Schematic + 22 HP panel (LUX / AUD)" },
-    image: "assets/products/cue-frames/preview.png?v=20261118",
+    image: "assets/products/cue-frames/preview.png?v=20261130r21",
     imageByDiv: {
-      LUX: "assets/products/cue-frames/preview.png?v=20261118",
-      AUD: "assets/products/cue-frames/preview_black.png?v=20261118",
-      VID: "assets/products/cue-frames/preview.png?v=20261118",
+      LUX: "assets/products/cue-frames/preview.png?v=20261130r21",
+      AUD: "assets/products/cue-frames/preview_black.png?v=20261130r21",
+      VID: "assets/products/cue-frames/preview.png?v=20261130r21",
     },
     tagline: {
       cs: "Osm knobů. Osm enginů na STM32F765. Jeden firmware pro světlo i zvuk.",
@@ -1221,8 +1221,8 @@ const PRODUCTS = {
       en: "Based on Mutable Instruments Frames (Émilie Gillet, CC-BY-SA 3.0).",
     },
     gallery: [
-      { src: "assets/products/cue-frames/preview.png?v=20261118", cap: { cs: "Hlavní výrobní panel 22 HP — LUX (bílý)", en: "Main 22 HP production panel — LUX (white)" } },
-      { src: "assets/products/cue-frames/preview_black.png?v=20261118", cap: { cs: "Hlavní výrobní panel 22 HP — AUD (černý)", en: "Main 22 HP production panel — AUD (black)" } },
+      { src: "assets/products/cue-frames/preview.png?v=20261130r21", cap: { cs: "Hlavní výrobní panel 22 HP — LUX (bílý)", en: "Main 22 HP production panel — LUX (white)" } },
+      { src: "assets/products/cue-frames/preview_black.png?v=20261130r21", cap: { cs: "Hlavní výrobní panel 22 HP — AUD (černý)", en: "Main 22 HP production panel — AUD (black)" } },
       { src: "assets/diagrams/cue-frames-firmware-lux.svg?v=20261118", cap: { cs: "Architektura firmwaru — LUX (světelná verze)", en: "Firmware architecture — LUX (light version)" } },
       { src: "assets/diagrams/cue-frames-firmware-aud.svg?v=20261118", cap: { cs: "Architektura firmwaru — AUD (zvuková verze)", en: "Firmware architecture — AUD (audio version)" } },
       { src: "assets/diagrams/cue-frames-modes-lux.svg?v=20261118", cap: { cs: "Přehled 8 režimů — LUX", en: "8-mode overview — LUX" } },
@@ -1230,7 +1230,7 @@ const PRODUCTS = {
     ],
     galleryByDiv: {
       LUX: [
-        { src: "assets/products/cue-frames/preview.png?v=20261118", cap: { cs: "Čelní panel 22 HP — LUX (Matte White PCB)", en: "22 HP Front Panel — LUX (Matte White PCB)" } },
+        { src: "assets/products/cue-frames/preview.png?v=20261130r21", cap: { cs: "Čelní panel 22 HP — LUX (Matte White PCB)", en: "22 HP Front Panel — LUX (Matte White PCB)" } },
         { src: "assets/diagrams/cue-frames-firmware-lux.svg?v=20261118", cap: { cs: "Architektura STM32F765 & výstupy (LUX)", en: "STM32F765 architecture & outputs (LUX)" } },
         { src: "assets/diagrams/cue-frames-modes-lux.svg?v=20261118", cap: { cs: "Přehled 8 režimů (MOD) & vrstvy 1:SHAPE–8:RANGE", en: "8 modes (MOD) & 1:SHAPE–8:RANGE layer" } },
         { src: "assets/diagrams/cue-frames-m1-cues-lux.svg?v=20261118", cap: { cs: "Mode 1 // Keyframer — 32 světelných scén & křivky", en: "Mode 1 // Keyframer — 32 lighting cues & curves" } },
@@ -1243,7 +1243,7 @@ const PRODUCTS = {
         { src: "assets/diagrams/cue-frames-m8-vco-lux.svg?v=20261118", cap: { cs: "Mode 8 // Poly VCO — 16oscilátorový ensemble (PCM5102A + 8× CV)", en: "Mode 8 // Poly VCO — 16-oscillator ensemble (PCM5102A + 8× CV)" } },
       ],
       AUD: [
-        { src: "assets/products/cue-frames/preview_black.png?v=20261118", cap: { cs: "Čelní panel 22 HP — AUD (Matte Black PCB)", en: "22 HP Front Panel — AUD (Matte Black PCB)" } },
+        { src: "assets/products/cue-frames/preview_black.png?v=20261130r21", cap: { cs: "Čelní panel 22 HP — AUD (Matte Black PCB)", en: "22 HP Front Panel — AUD (Matte Black PCB)" } },
         { src: "assets/diagrams/cue-frames-firmware-aud.svg?v=20261118", cap: { cs: "Architektura STM32F765 & výstupy (AUD)", en: "STM32F765 architecture & outputs (AUD)" } },
         { src: "assets/diagrams/cue-frames-modes-aud.svg?v=20261118", cap: { cs: "Přehled 8 režimů (MOD) & vrstvy 1:SHAPE–8:RANGE", en: "8 modes (MOD) & 1:SHAPE–8:RANGE layer" } },
         { src: "assets/diagrams/cue-frames-m1-cues-aud.svg?v=20261118", cap: { cs: "Mode 1 // Keyframer — 32 scén & plynulý CV morf", en: "Mode 1 // Keyframer — 32 scenes & CV morphing" } },
@@ -1266,7 +1266,7 @@ const PRODUCTS = {
     hp: "22 HP",
     serial: "DD-CB01 // 3X3X3.PERM",
     status: { cs: "Schéma + DPS + panel 22 HP (Rev 1.0 · KiCad 10)", en: "Schematic + PCB + 22 HP panel (Rev 1.0 · KiCad 10)" },
-    image: "assets/products/cube-seq/preview.png?v=20261118d",
+    image: "assets/products/cube-seq/preview.png?v=20261130r21",
     tagline: {
       cs: "Generativní 2D Rubikova kostka: 9× potů vč. KEY/OCT & rytmické sekce, 54 stupnic na LED matici.",
       en: "Generative 2D Rubik's Cube sequencer with 9 performance/rhythm pots, 54-LED scale picker & dual memories.",
@@ -1358,7 +1358,7 @@ const PRODUCTS = {
       S("Napájení", "Power", { cs: "±12 V Eurorack (odhad ~230 mA +12 V LED max / 25 mA −12 V)", en: "±12 V Eurorack (est. ~230 mA +12 V LED max / 25 mA −12 V)" }, "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/cube-seq/preview.png?v=20261118d", cap: { cs: "Čelní panel 22 HP (Rev 1.0) — 9 potenciometrů (KEY, OCT, DEJA VU, PROB, RATCHET, DENSITY) & 15 I/O", en: "22 HP Front Panel (Rev 1.0) — 9 pots (KEY, OCT, DEJA VU, PROB, RATCHET, DENSITY) & 15 I/O" } },
+      { src: "assets/products/cube-seq/preview.png?v=20261130r21", cap: { cs: "Čelní panel 22 HP (Rev 1.0) — 9 potenciometrů (KEY, OCT, DEJA VU, PROB, RATCHET, DENSITY) & 15 I/O", en: "22 HP Front Panel (Rev 1.0) — 9 pots (KEY, OCT, DEJA VU, PROB, RATCHET, DENSITY) & 15 I/O" } },
       { src: "assets/diagrams/cube-seq-pipeline.svg?v=20261118d", cap: { cs: "Architektura CUBE_SEQ Rev 1.0: 4× EC11, 9× POT, 54 stupnic & 4× CV + 3× Gate", en: "CUBE_SEQ Rev 1.0 Architecture: 4× EC11, 9× POT, 54 scales & 4× CV + 3× Gate" } },
     ],
     related: ["cue-frames", "elements-v04", "the-in"],
@@ -1370,7 +1370,7 @@ const PRODUCTS = {
     hp: "10 HP",
     serial: "DD-MB01 // REV 2.0",
     status: { cs: "Frontpanel 10 HP · revize PCB v přípravě", en: "10 HP front panel · PCB revision in progress" },
-    image: "assets/products/monobox/preview.png?v=20261118a",
+    image: "assets/products/monobox/preview.png?v=20261130r21",
     tagline: {
       cs: "Vestavný 10 HP reproduktorový odposlech přímo do Eurorack skříně.",
       en: "Built-in 10 HP Eurorack speaker monitor for quick patching and rehearsal checks.",
@@ -1438,7 +1438,7 @@ const PRODUCTS = {
       S("Napájení", "Power", "+12 V Eurorack (−12 V nezapojeno)", "doc", true),
     ],
     gallery: [
-      { src: "assets/products/monobox/preview.png?v=20261118a", cap: { cs: "Čelní panel 10 HP — DECØY DEVICES AUDIO", en: "10 HP Front Panel — DECØY DEVICES AUDIO" } },
+      { src: "assets/products/monobox/preview.png?v=20261130r21", cap: { cs: "Čelní panel 10 HP — DECØY DEVICES AUDIO", en: "10 HP Front Panel — DECØY DEVICES AUDIO" } },
     ],
     related: ["the-out", "the-in", "cube-seq"],
   },
@@ -1580,8 +1580,8 @@ const PRODUCTS = {
       S("Rozměry hlavní PCB", "Main PCB dimensions", "112,5 × 233,05 mm (desktop formát)", "doc", true),
       S("Řídicí MCU", "Control MCU", "STM32C092RCT6TR (ARM Cortex-M0+, 48 MHz, 12× přímý 12-bit ADC)", "doc", true),
       S("Komunikace MCU ↔ Host", "MCU ↔ Host bus", "UART 3,3 V @ 1 Mbaud (16 ms paket s CRC/XOR) + HOST_READY, SN74AVC4T245PW + 330 Ω", "doc", true),
-      S("Varianta A (VIDEO_SYNTH_RPI)", "Variant A (VIDEO_SYNTH_RPI)", { cs: "Raspberry Pi Zero 2 W · OpenFrameworks / GLSL · vlastní microUSB 5 V · mini-HDMI", en: "Raspberry Pi Zero 2 W · OpenFrameworks / GLSL · own 5 V microUSB · mini-HDMI" }, "doc", true),
-      S("Varianta B (VIDEO_SYNTH_FPGA)", "Variant B (VIDEO_SYNTH_FPGA)", { cs: "Sipeed Tang Nano 20K (GW2AR-18) · FPGA video engine · 5 V přes SJ_FPGA_5V · HDMI", en: "Sipeed Tang Nano 20K (GW2AR-18) · FPGA video engine · 5 V via SJ_FPGA_5V · HDMI" }, "doc", true),
+      S("Varianta A (FVCK_GIRL_RPI)", "Variant A (FVCK_GIRL_RPI)", { cs: "Raspberry Pi Zero 2 W · OpenFrameworks / GLSL · vlastní microUSB 5 V · mini-HDMI", en: "Raspberry Pi Zero 2 W · OpenFrameworks / GLSL · own 5 V microUSB · mini-HDMI" }, "doc", true),
+      S("Varianta B (FVCK_GIRL_FPGA)", "Variant B (FVCK_GIRL_FPGA)", { cs: "Sipeed Tang Nano 20K (GW2AR-18) · FPGA video engine · 5 V přes SJ_FPGA_5V · HDMI", en: "Sipeed Tang Nano 20K (GW2AR-18) · FPGA video engine · 5 V via SJ_FPGA_5V · HDMI" }, "doc", true),
       S("Budoucí SBC platformy", "Future SBC roadmap", { cs: "Orange Pi (Zero 2W / 3B / 5) & Radxa (Zero 3W / Rock 5) — stejný UART protokol", en: "Orange Pi (Zero 2W / 3B / 5) & Radxa (Zero 3W / Rock 5) — same UART protocol" }, "doc", true),
       S("Ovládací prvky", "Controls", { cs: "8× Alpha pot + 4× Bourns PTL45 LED fader + 8× Cherry MX + EC11 enkodér", en: "8× Alpha pots + 4× Bourns PTL45 LED faders + 8× Cherry MX + EC11 encoder" }, "doc"),
       S("Napájení hlavní PCB", "Main PCB power", "USB-C 5 V sink (5,1 kΩ CC1/CC2), PTC 1,5 A, SMBJ5.0CA, 2× AP2112K-3.3", "doc", true),
@@ -1726,6 +1726,128 @@ const PRODUCTS = {
     related: ["fvck-girl", "dmx-out", "cue-frames"],
   },
 
+  "decoy-grid": {
+    division: "VID",
+    tab: "desktop",
+    name: "DECOY_GRID",
+    hp: "MODULAR · 106×106 mm",
+    serial: "DD-GR01 // MAG.MESH",
+    status: {
+      cs: "GRID_CORE KiCad 10 + 7 modulů + STM32H562 firmware",
+      en: "GRID_CORE KiCad 10 + 7 modules + STM32H562 firmware",
+    },
+    image: "assets/products/decoy-grid/preview.svg",
+    tagline: {
+      cs: "Otevřený modulární magnetický MIDI/HID kontroler inspirovaný Intech Studio Grid: 106 × 106 mm bloky (EN16, PO16, BU16, PBF4, EF44, TEK2, VSN1) propojené 4směrnou pogo-pin sběrnicí přes jediný USB-C kabel.",
+      en: "Open modular magnetic MIDI/HID controller ecosystem cloning Intech Studio Grid: 106 × 106 mm tiles (EN16, PO16, BU16, PBF4, EF44, TEK2, VSN1) linked via 4-edge pogo-pin mesh over a single USB-C cable.",
+    },
+    short: {
+      cs: "7 výměnných modulů na univerzální desce GRID_CORE (STM32H562RGT6 @ 250 MHz): 8× N52 magnetů + 4× symetrický 6pin pogo UART mesh na každé hraně, jednokabelové USB-C napájení až 8 bloků, USB MIDI/HID & RGB LED zpětná vazba.",
+      en: "7 modular tops on a universal GRID_CORE motherboard (STM32H562RGT6 @ 250 MHz): 8× N52 magnets + 4× symmetric 6-pin pogo UART mesh per edge, single USB-C powering up to 8 tiles, USB MIDI/HID & RGB LED feedback.",
+    },
+    long: {
+      cs: [
+        "UNIVERZÁLNÍ ZÁKLADNA GRID_CORE (106 × 106 MM): Každý blok ekosystému DECOY_GRID sdílí stejnou 4vrstvou základní desku GRID_CORE s procesorem STM32H562RGT6 (Cortex-M33 @ 250 MHz, 1 MB Flash, 640 KB SRAM), duálním LDO napájením AP2112K-3.3 (+3V3 digitální / +3.3V analogová větev) a USB-C konektorem s ESD ochranou USBLC6-2SC6. Přiložením horní ovládací desky na 2×20 konektor J_TOP_A firmware automaticky rozpozná typ modulu přes rezistorový dělič MOD_ID_ADC.",
+        "4SMĚRNÁ MAGNETICKÁ POGO-PIN SBĚRNICE (ROTATION-AGNOSTIC): Všechny čtyři hrany desky nesou dvojici N52 neodymových magnetů (3×3×3 mm) a vycentrovaný 6pinový pogo konektor se symetrickým palindromickým pinoutem [GND, +5V, TX, RX, +5V, GND]. Díky zrcadlovému rozložení pinů i magnetů lze moduly skládat libovolně otočené o 0° / 90° / 180° / 270° bez rizika zkratu. Čtyři hardwarové UART sběrnice (USART1/2/3/6) přenášejí události i napájení napříč celou sítí k uzlu připojenému k USB-C.",
+        "KOMPLETNÍ ŘADA 7 MODULŮ (EN16, PO16, BU16, PBF4, EF44, TEK2, VSN1): Řada pokrývá 16× nekonečný push enkodér (EN16), 16× analogový potenciometr (PO16), 16× Hall/MX tlačítko (BU16), hybridní mixážní moduly s 30mm a 60mm fadery (PBF4, EF44), duální bezdotyková jog kolečka AS5600 (TEK2) i vizuální kontroler VSN1 s 320×240 IPS displejem ST7789.",
+      ],
+      en: [
+        "UNIVERSAL GRID_CORE MOTHERBOARD (106 × 106 MM): Every tile in the DECOY_GRID ecosystem shares the same 4-layer GRID_CORE motherboard built around an STM32H562RGT6 (Cortex-M33 @ 250 MHz, 1 MB Flash, 640 KB SRAM), dual AP2112K-3.3 LDO rails (digital +3V3 and clean analog +3.3V), and a USBLC6-2SC6-protected USB-C port. Attached top decks are auto-identified over the 2×20 J_TOP_A header via MOD_ID_ADC.",
+        "4-EDGE SYMMETRIC MAGNETIC POGO-PIN MESH: Each edge pairs two N52 neodymium magnets (3×3×3 mm) with a centered 6-pin spring-loaded pogo bus in a palindromic layout [GND, +5V, TX, RX, +5V, GND]. Any tile snaps onto any edge in 0°, 90°, 180°, or 270° orientation with zero shorting risk, while USART1/2/3/6 dynamically discover neighbor coordinates and route events to the USB-C Master.",
+        "COMPLETE 7-MODULE LINEUP (EN16, PO16, BU16, PBF4, EF44, TEK2, VSN1): Covers 16× push encoders (EN16), 16× rotary pots (PO16), 16× Hall/MX keys (BU16), 30 mm / 60 mm fader hybrids (PBF4, EF44), dual AS5600 jog wheels (TEK2), and the VSN1 visual unit with a 320×240 ST7789 IPS display.",
+      ],
+    },
+    comparisonMeta: {
+      num: { cs: "// RODINA MODULŮ DECOY_GRID (106 × 106 MM)", en: "// DECOY_GRID MODULE FAMILY (106 × 106 MM)" },
+      heading: { cs: "PŘEHLED 7 MODULŮ EKOSYSTÉMU", en: "7-MODULE ECOSYSTEM COMPARISON" },
+      col0: { cs: "PARAMETR", en: "PARAMETER" },
+      col1: { cs: "4×4 MATICE: EN16 / PO16 / BU16", en: "4×4 MATRIX: EN16 / PO16 / BU16" },
+      col2: { cs: "HYBRIDNÍ FADERY: PBF4 / EF44", en: "FADER HYBRIDS: PBF4 / EF44" },
+      col3: { cs: "JOG & DISPLEJ: TEK2 / VSN1", en: "JOG & DISPLAY: TEK2 / VSN1" },
+    },
+    comparison: [
+      {
+        f: { cs: "Ovládací prvky", en: "Controls" },
+        orig: { cs: "EN16: 16× push enkodér · PO16: 16× pot · BU16: 16× Hall/MX klávesa", en: "EN16: 16× push encoders · PO16: 16× pots · BU16: 16× Hall/MX keys" },
+        v04: { cs: "PBF4: 4× pot + 4× 30mm fader + 4× btn · EF44: 4× enkodér + 4× 60mm fader", en: "PBF4: 4× pots + 4× 30 mm faders + 4× btns · EF44: 4× encoders + 4× 60 mm faders" },
+        imp: { cs: "TEK2: 2× jog + 8× Hall btn · VSN1: 320×240 IPS LCD + 1× jog + 8× Hall + 4× soft btn", en: "TEK2: 2× jogs + 8× Hall keys · VSN1: 320×240 IPS LCD + 1× jog + 8× Hall + 4× soft btns" },
+      },
+      {
+        f: { cs: "Senzory & skenování", en: "Sensing & scan" },
+        orig: { cs: "6× 74HC165 (SPI1) / CD74HC4067M (12bit ADC)", en: "6× 74HC165 (SPI1) / CD74HC4067M (12-bit ADC)" },
+        v04: { cs: "CD74HC4067M + přímé ADC vstupy + 74HC165", en: "CD74HC4067M + direct ADC channels + 74HC165" },
+        imp: { cs: "AS5600 12bit magnetické Hall enkodéry (I2C1) + ST7789 SPI1 LCD", en: "AS5600 12-bit magnetic Hall encoders (I2C1) + ST7789 SPI1 LCD" },
+      },
+      {
+        f: { cs: "Magnetické propojení", en: "Magnetic mesh" },
+        orig: { cs: "4× symetrický 6pin pogo konektor + 8× N52 magnet", en: "4× symmetric 6-pin pogo connector + 8× N52 magnets" },
+        v04: { cs: "4× symetrický 6pin pogo konektor + 8× N52 magnet", en: "4× symmetric 6-pin pogo connector + 8× N52 magnets" },
+        imp: { cs: "4× symetrický 6pin pogo konektor + 8× N52 magnet", en: "4× symmetric 6-pin pogo connector + 8× N52 magnets" },
+      },
+      {
+        f: { cs: "Protokoly", en: "Protocols" },
+        orig: { cs: "USB MIDI, TRS Type-A MIDI, USB HID, 4× page ActionEngine", en: "USB MIDI, TRS Type-A MIDI, USB HID, 4× page ActionEngine" },
+        v04: { cs: "USB MIDI, TRS Type-A MIDI, USB HID, 4× page ActionEngine", en: "USB MIDI, TRS Type-A MIDI, USB HID, 4× page ActionEngine" },
+        imp: { cs: "USB MIDI, TRS MIDI, HID + živá telemetrie na IPS LCD (VSN1)", en: "USB MIDI, TRS MIDI, HID + live IPS LCD telemetry (VSN1)" },
+      },
+    ],
+    useCases: [
+      {
+        t: { cs: "Rozšiřitelný control surface pro DAW, VJing & DMX", en: "Expandable control surface for DAW, VJing & DMX" },
+        d: {
+          cs: "Přicvakni EN16, EF44 a VSN1 jedním USB-C kabelem podle konkrétní show — bez driverů a bez změti kabelů.",
+          en: "Snap EN16, EF44, and VSN1 together over a single USB-C cable tailored to each show — class-compliant and cable-free.",
+        },
+      },
+      {
+        t: { cs: "Komplementární ovladač k FVCK_BOY, FVCK_GIRL & DMX_Processor", en: "Companion surface for FVCK_BOY, FVCK_GIRL & DMX_Processor" },
+        d: {
+          cs: "Volitelný TRS Type-A MIDI port (UART5) i USB MIDI umožňují ovládat video shadery FVCK_GIRL nebo MA3 Grid palety v DMX_Processoru.",
+          en: "Optional TRS Type-A MIDI (UART5) and USB MIDI drive FVCK_GIRL video shaders or MA3 Grid palettes on DMX_Processor.",
+        },
+      },
+    ],
+    controls: {
+      cs: [
+        "EN16 (DD-GR01): 16× nekonečný push enkodér + 16× RGB LED prstenec",
+        "PO16 (DD-GR02): 16× otočný potenciometr 10 kΩ + 16× RGB LED",
+        "BU16 (DD-GR03): 16× Hall-effect / MX spínač + 16× RGB LED",
+        "PBF4 (DD-GR04): 4× pot + 4× 30mm fader + 4× tlačítko + 12× RGB LED",
+        "EF44 (DD-GR05): 4× push enkodér + 4× 60mm fader + 8× RGB LED",
+        "TEK2 (DD-GR06): 2× AS5600 push jog kolečko + 8× Hall tlačítko",
+        "VSN1 (DD-GR07): 320×240 IPS LCD (ST7789) + 1× jog + 8× Hall + 4× soft tlačítko",
+      ],
+      en: [
+        "EN16 (DD-GR01): 16× endless push encoders + 16× RGB LED rings",
+        "PO16 (DD-GR02): 16× 10 kΩ rotary pots + 16× RGB LEDs",
+        "BU16 (DD-GR03): 16× Hall-effect / MX switches + 16× RGB LEDs",
+        "PBF4 (DD-GR04): 4× pots + 4× 30 mm faders + 4× buttons + 12× RGB LEDs",
+        "EF44 (DD-GR05): 4× push encoders + 4× 60 mm faders + 8× RGB LEDs",
+        "TEK2 (DD-GR06): 2× AS5600 push jog wheels + 8× Hall switches",
+        "VSN1 (DD-GR07): 320×240 IPS LCD (ST7789) + 1× jog + 8× Hall + 4× soft keys",
+      ],
+    },
+    specs: [
+      S("Formát bloku", "Tile dimensions", "106,0 × 106,0 mm (zaoblení R3 mm, univerzální základna GRID_CORE)", "doc", true),
+      S("Hlavní MCU", "Main MCU", "STM32H562RGT6 (LQFP-64, Cortex-M33 @ 250 MHz, 1 MB Flash, 640 KB SRAM)", "doc", true),
+      S("Magnetická sběrnice", "Magnetic mesh bus", "4× 6pin symetrický pogo konektor (USART1/2/3/6) + 8× N52 magnet 3×3×3 mm", "doc", true),
+      S("USB-C & napájení", "USB-C & power", "Jednokabelový USB-C Host (5 V, 3 A PTC, SS34 power-OR) + 2× AP2112K-3.3 (+3V3 / +3.3V)", "doc", true),
+      S("Rozhraní horní desky", "Top-deck interface", "J_TOP_A (2×20 pin): SPI1, SPI2 (WS2812B), I2C1 (AS5600), 16ch MUX ADC, MOD_ID_ADC", "doc"),
+      S("Open-hardware předloha", "Reference design", "Plný klon Intech Studio Grid (EN16, PO16, BU16, PBF4, EF44, TEK2, VSN1)", "doc", true),
+    ],
+    gallery: [
+      { src: "assets/products/decoy-grid/preview.svg", cap: { cs: "DECOY_GRID — přehled všech 7 magnetických modulů (EN16..VSN1)", en: "DECOY_GRID — full 7-module magnetic ecosystem overview (EN16..VSN1)" } },
+      { src: "assets/products/decoy-grid/en16.svg", cap: { cs: "EN16 — 16× nekonečný push enkodér", en: "EN16 — 16× endless push encoders" } },
+      { src: "assets/products/decoy-grid/po16.svg", cap: { cs: "PO16 — 16× otočný potenciometr", en: "PO16 — 16× rotary potentiometers" } },
+      { src: "assets/products/decoy-grid/bu16.svg", cap: { cs: "BU16 — 16× Hall/MX tlačítko", en: "BU16 — 16× Hall/MX keys" } },
+      { src: "assets/products/decoy-grid/pbf4.svg", cap: { cs: "PBF4 — 4× pot + 4× 30mm fader + 4× tlačítko", en: "PBF4 — 4× pots + 4× 30 mm faders + 4× buttons" } },
+      { src: "assets/products/decoy-grid/ef44.svg", cap: { cs: "EF44 — 4× push enkodér + 4× 60mm fader", en: "EF44 — 4× push encoders + 4× 60 mm faders" } },
+      { src: "assets/products/decoy-grid/tek2.svg", cap: { cs: "TEK2 — 2× jog kolečko + 8× Hall tlačítko", en: "TEK2 — 2× jog wheels + 8× Hall keys" } },
+      { src: "assets/products/decoy-grid/vsn1.svg", cap: { cs: "VSN1 — 320×240 IPS LCD + jog + 8× Hall", en: "VSN1 — 320×240 IPS LCD + jog + 8× Hall" } },
+    ],
+    related: ["fvck-boy", "fvck-girl", "dmx-processor"],
+  },
+
   /* ------------------------------------------------------- RETRO & NOVÉ MODULY */
   "opl3-fm": {
     division: "AUD",
@@ -1733,7 +1855,7 @@ const PRODUCTS = {
     hp: "18 HP",
     serial: "DD-RT04 // RTR.FM.01",
     status: { cs: "Schéma + 2vrstvá PCB + panel + firmware", en: "Schematic + 2-layer PCB + panel + firmware" },
-    image: "assets/products/opl3-fm/preview.png?v=20261123g",
+    image: "assets/products/opl3-fm/preview.png?v=20261130r21",
     tagline: {
       cs: "Monofonní 4-operátorový FM oscilátor se skutečným čipem Yamaha YMF262-M (OPL3) a 16bit DAC YAC512-M.",
       en: "Monophonic 4-operator FM oscillator powered by a genuine Yamaha YMF262-M (OPL3) & 16-bit YAC512-M DAC.",
@@ -1804,7 +1926,7 @@ const PRODUCTS = {
       S("Odběr +12 V / −12 V", "Current draw +12 V / −12 V", "+12 V ≈ 76 mA · −12 V ≈ 16 mA", "doc", true),
     ],
     gallery: [
-      { src: "assets/products/opl3-fm/preview.png?v=20261123g", cap: { cs: "Čelní panel 18 HP — RETRO smaragdová + ENIG zlato (retro_silicon)", en: "18 HP Front Panel — RETRO Emerald + ENIG Gold (retro_silicon)" } },
+      { src: "assets/products/opl3-fm/preview.png?v=20261130r21", cap: { cs: "Čelní panel 18 HP — RETRO smaragdová + ENIG zlato (retro_silicon)", en: "18 HP Front Panel — RETRO Emerald + ENIG Gold (retro_silicon)" } },
     ],
     related: ["triple-psg", "elements-v04", "cube-seq", "the-out"],
   },
@@ -1815,7 +1937,7 @@ const PRODUCTS = {
     hp: "20 HP",
     serial: "DD-RT03 // RTR.PSG.03",
     status: { cs: "Schéma + PCB + panel + firmware + SysEx", en: "Schematic + PCB + panel + firmware + SysEx" },
-    image: "assets/products/triple-psg/preview.png?v=20261123g",
+    image: "assets/products/triple-psg/preview.png?v=20261130r21",
     tagline: {
       cs: "Tříhlasý chiptune oscilátor s paticí pro originální AY-3-8910 / YM2149F, MIDI CC & SysEx.",
       en: "Triple chiptune voice with drop-in autodetect socket for AY-3-8910 / YM2149F, MIDI CC & SysEx.",
@@ -1918,7 +2040,7 @@ const PRODUCTS = {
       S("Čelní panel", "Front panel", { cs: "RETRO smaragdově zelená PCB + ENIG zlato + reliéf retro_arcade", en: "RETRO emerald green PCB + ENIG gold + retro_arcade relief" }, "doc"),
     ],
     gallery: [
-      { src: "assets/products/triple-psg/preview.png?v=20261123g", cap: { cs: "Čelní panel 20 HP — RETRO smaragdová + ENIG zlato (retro_arcade)", en: "20 HP Front Panel — RETRO Emerald + ENIG Gold (retro_arcade)" } },
+      { src: "assets/products/triple-psg/preview.png?v=20261130r21", cap: { cs: "Čelní panel 20 HP — RETRO smaragdová + ENIG zlato (retro_arcade)", en: "20 HP Front Panel — RETRO Emerald + ENIG Gold (retro_arcade)" } },
     ],
     related: ["opl3-fm", "cube-seq", "elements-v04", "the-out"],
   },
@@ -1929,7 +2051,7 @@ const PRODUCTS = {
     hp: "20 HP",
     serial: "DD-DP02 // LUX.PROC.02",
     status: { cs: "Architektura + 20 HP panel + README", en: "Architecture + 20 HP panel + README" },
-    image: "assets/products/dmx-processor/preview.png?v=20261123g",
+    image: "assets/products/dmx-processor/preview.png?v=20261130r21",
     tagline: {
       cs: "Mikro-DMX pult, multiefekt, DMX looper, CV-to-n-DMX router a CDJ-style Ethernet LINK v 20 HP.",
       en: "Micro-DMX desk, multieffect, DMX looper, CV-to-n-DMX router & CDJ-style Ethernet LINK in 20 HP.",
@@ -2000,7 +2122,7 @@ const PRODUCTS = {
       S("Stav návrhu", "Design status", { cs: "Architektura + 20 HP panel (sendvičová PCB v přípravě)", en: "Architecture + 20 HP panel (sandwich PCB in development)" }, "tbd", true),
     ],
     gallery: [
-      { src: "assets/products/dmx-processor/preview.png?v=20261123g", cap: { cs: "Čelní panel 20 HP — DECØY DEVICES LIGHT (Matte White PCB)", en: "20 HP Front Panel — DECØY DEVICES LIGHT (Matte White PCB)" } },
+      { src: "assets/products/dmx-processor/preview.png?v=20261130r21", cap: { cs: "Čelní panel 20 HP — DECØY DEVICES LIGHT (Matte White PCB)", en: "20 HP Front Panel — DECØY DEVICES LIGHT (Matte White PCB)" } },
     ],
     related: ["dmx-out", "patchbay-8ch", "patchbay-16ch", "fvck-boy", "cue-frames"],
   },
@@ -2012,7 +2134,7 @@ const PRODUCTS = {
     hp: "8 + 8 HP",
     serial: "DD-AU16A/B // TWIN-F303",
     status: { cs: "Schéma + PCB + panely + FPU firmware", en: "Schematic + PCB + panels + FPU firmware" },
-    image: "assets/products/twin-peaks/preview.png?v=20261126a",
+    image: "assets/products/twin-peaks/preview.png?v=20261130r21",
     tagline: {
       cs: "Duální ADSR/LFO/Drum procesor na STM32F303CC s diptychovým panelem Laura Palmer a 808/909 FPU bicími.",
       en: "Dual ADSR/LFO/Drum processor on STM32F303CC with Laura Palmer diptych panels & FPU 808/909 drums.",
@@ -2102,11 +2224,11 @@ const PRODUCTS = {
       S("Odběr & cena stavby", "Draw & est. BOM", { cs: "±12 V · odhad ~$49.01 USD (1 127 Kč) / modul @ 5 ks", en: "±12 V · est. ~$49.01 USD (1,127 CZK) / unit @ 5 pcs" }, "doc"),
     ],
     gallery: [
-      { src: "assets/products/twin-peaks/preview.png?v=20261126a", cap: { cs: "Diptych TWIN + PEAKS (16 HP celek — Laura Palmer HASL reliéf)", en: "TWIN + PEAKS Diptych (16 HP pair — Laura Palmer HASL relief)" } },
-      { src: "assets/products/twin-peaks/twin_preview.png?v=20261126a", cap: { cs: "Levý modul TWIN (8 HP)" , en: "Left Module TWIN (8 HP)" } },
-      { src: "assets/products/twin-peaks/peaks_preview.png?v=20261126a", cap: { cs: "Pravý modul PEAKS (8 HP)", en: "Right Module PEAKS (8 HP)" } },
-      { src: "assets/products/twin-peaks/twin_3d.png?v=20261126a", cap: { cs: "3D náhled panelu TWIN", en: "TWIN 3D Panel Render" } },
-      { src: "assets/products/twin-peaks/peaks_3d.png?v=20261126a", cap: { cs: "3D náhled panelu PEAKS", en: "PEAKS 3D Panel Render" } },
+      { src: "assets/products/twin-peaks/preview.png?v=20261130r21", cap: { cs: "Diptych TWIN + PEAKS (16 HP celek — Laura Palmer HASL reliéf)", en: "TWIN + PEAKS Diptych (16 HP pair — Laura Palmer HASL relief)" } },
+      { src: "assets/products/twin-peaks/twin_preview.png?v=20261130r21", cap: { cs: "Levý modul TWIN (8 HP)" , en: "Left Module TWIN (8 HP)" } },
+      { src: "assets/products/twin-peaks/peaks_preview.png?v=20261130r21", cap: { cs: "Pravý modul PEAKS (8 HP)", en: "Right Module PEAKS (8 HP)" } },
+      { src: "assets/products/twin-peaks/twin_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu TWIN", en: "TWIN 3D Panel Render" } },
+      { src: "assets/products/twin-peaks/peaks_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu PEAKS", en: "PEAKS 3D Panel Render" } },
     ],
     related: ["braids-v50", "bass-drum", "trigger-sequencer", "vca-1"],
   },
@@ -2117,7 +2239,7 @@ const PRODUCTS = {
     hp: "12 HP",
     serial: "DD-AU50 // BRAIDS",
     status: { cs: "Schéma + PCB + panel + F3.0 FPU firmware", en: "Schematic + PCB + panel + F3.0 FPU firmware" },
-    image: "assets/products/braids-v50/preview.png?v=20261126a",
+    image: "assets/products/braids-v50/preview.png?v=20261130r21",
     tagline: {
       cs: "12 HP makro-oscilátor upgradovaný na STM32F303CCT6 s 8 FPU bicími enginy a menu efekty DRIV / PNCH.",
       en: "12 HP macro oscillator upgraded to STM32F303CCT6 with 8 FPU drum engines & DRIV / PNCH display menu.",
@@ -2207,8 +2329,8 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$58.89 USD (1 354 Kč) / 1 ks při 5ks sérii", "doc"),
     ],
     gallery: [
-      { src: "assets/products/braids-v50/preview.png?v=20261126a", cap: { cs: "Čelní panel 12 HP — DECØY DEVICES AUDIO", en: "12 HP Front Panel — DECØY DEVICES AUDIO" } },
-      { src: "assets/products/braids-v50/panel_3d.png?v=20261126a", cap: { cs: "3D náhled panelu BRAIDS", en: "BRAIDS 3D Panel Render" } },
+      { src: "assets/products/braids-v50/preview.png?v=20261130r21", cap: { cs: "Čelní panel 12 HP — DECØY DEVICES AUDIO", en: "12 HP Front Panel — DECØY DEVICES AUDIO" } },
+      { src: "assets/products/braids-v50/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu BRAIDS", en: "BRAIDS 3D Panel Render" } },
     ],
     related: ["twin-peaks", "elements-v04", "rings", "vca-1"],
   },
@@ -2219,7 +2341,7 @@ const PRODUCTS = {
     hp: "18 HP",
     serial: "DD-AU14 // BD.01",
     status: { cs: "Schéma + PCB + panel + 3D render", en: "Schematic + PCB + panel + 3D render" },
-    image: "assets/products/bass-drum/preview.png?v=20261126a",
+    image: "assets/products/bass-drum/preview.png?v=20261130r21",
     tagline: {
       cs: "100% analogový 18 HP kick & woodblock syntezátor postavený na duálních OTA LM13700.",
       en: "All-analog 18 HP bass drum & woodblock percussion synthesizer driven by dual LM13700 OTAs.",
@@ -2278,9 +2400,9 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$68.18 USD (1 568 Kč) / 1 ks při 5ks sérii", "doc"),
     ],
     gallery: [
-      { src: "assets/products/bass-drum/preview.png?v=20261126a", cap: { cs: "Čelní panel 18 HP — SMAŽÁK (DECØY DEVICES AUDIO)", en: "18 HP Front Panel — SMAŽÁK (DECØY DEVICES AUDIO)" } },
-      { src: "assets/products/bass-drum/panel_3d.png?v=20261126a", cap: { cs: "3D náhled panelu SMAŽÁK", en: "SMAŽÁK 3D Panel Render" } },
-      { src: "assets/products/bass-drum/render.png?v=20261126a", cap: { cs: "Kompletní 3D vizualizace osazeného modulu", en: "Full 3D Hardware Assembly Render" } },
+      { src: "assets/products/bass-drum/preview.png?v=20261130r21", cap: { cs: "Čelní panel 18 HP — SMAŽÁK (DECØY DEVICES AUDIO)", en: "18 HP Front Panel — SMAŽÁK (DECØY DEVICES AUDIO)" } },
+      { src: "assets/products/bass-drum/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu SMAŽÁK", en: "SMAŽÁK 3D Panel Render" } },
+      { src: "assets/products/bass-drum/render.png?v=20261130r21", cap: { cs: "Kompletní 3D vizualizace osazeného modulu", en: "Full 3D Hardware Assembly Render" } },
     ],
     related: ["trigger-sequencer", "twin-peaks", "vca-1", "the-out"],
   },
@@ -2291,7 +2413,7 @@ const PRODUCTS = {
     hp: "18 HP",
     serial: "DD-AU15 // CLOUDS-H7",
     status: { cs: "Schéma + PCB + H7 firmware + panel", en: "Schematic + PCB + H7 firmware + panel" },
-    image: "assets/products/clouds/preview.png?v=20261126a",
+    image: "assets/products/clouds/preview.png?v=20261130r21",
     tagline: {
       cs: "18 HP granulární texturovací procesor přepracovaný na STM32H743 + 24bit kodek TI PCM3060.",
       en: "18 HP granular texture synthesizer upgraded to STM32H743 + 24-bit TI PCM3060 codec.",
@@ -2352,8 +2474,8 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$71.32 USD (1 640 Kč) / 1 ks při 5ks sérii", "doc"),
     ],
     gallery: [
-      { src: "assets/products/clouds/preview.png?v=20261126a", cap: { cs: "Čelní panel 18 HP — CLOUDS-H7 (DECØY DEVICES AUDIO)", en: "18 HP Front Panel — CLOUDS-H7 (DECØY DEVICES AUDIO)" } },
-      { src: "assets/products/clouds/panel_3d.png?v=20261126a", cap: { cs: "3D náhled panelu CLOUDS-H7", en: "CLOUDS-H7 3D Panel Render" } },
+      { src: "assets/products/clouds/preview.png?v=20261130r21", cap: { cs: "Čelní panel 18 HP — CLOUDS-H7 (DECØY DEVICES AUDIO)", en: "18 HP Front Panel — CLOUDS-H7 (DECØY DEVICES AUDIO)" } },
+      { src: "assets/products/clouds/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu CLOUDS-H7", en: "CLOUDS-H7 3D Panel Render" } },
     ],
     related: ["rings", "elements-v04", "warps", "the-out"],
   },
@@ -2364,7 +2486,7 @@ const PRODUCTS = {
     hp: "14 HP",
     serial: "DD-AU17 // RINGS-01",
     status: { cs: "Schéma + PCB + panel + firmware", en: "Schematic + PCB + panel + firmware" },
-    image: "assets/products/rings/preview.png?v=20261126a",
+    image: "assets/products/rings/preview.png?v=20261130r21",
     tagline: {
       cs: "14 HP polyfonní fyzikálně-modelovací rezonátor (Modal, Sympathetic Strings, Karplus-Strong).",
       en: "14 HP polyphonic physical-modeling resonator (Modal, Sympathetic Strings & Modulated String).",
@@ -2425,8 +2547,8 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$67.68 USD (1 557 Kč) / 1 ks při 5ks sérii", "doc"),
     ],
     gallery: [
-      { src: "assets/products/rings/preview.png?v=20261126a", cap: { cs: "Čelní panel 14 HP — RINGS (DECØY DEVICES AUDIO)", en: "14 HP Front Panel — RINGS (DECØY DEVICES AUDIO)" } },
-      { src: "assets/products/rings/panel_3d.png?v=20261126a", cap: { cs: "3D náhled panelu RINGS", en: "RINGS 3D Panel Render" } },
+      { src: "assets/products/rings/preview.png?v=20261130r21", cap: { cs: "Čelní panel 14 HP — RINGS (DECØY DEVICES AUDIO)", en: "14 HP Front Panel — RINGS (DECØY DEVICES AUDIO)" } },
+      { src: "assets/products/rings/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu RINGS", en: "RINGS 3D Panel Render" } },
     ],
     related: ["elements-v04", "clouds", "warps", "braids-v50"],
   },
@@ -2437,7 +2559,7 @@ const PRODUCTS = {
     hp: "10 HP",
     serial: "DD-AU18 // WARPS-01",
     status: { cs: "Schéma + PCB + panel + firmware", en: "Schematic + PCB + panel + firmware" },
-    image: "assets/products/warps/preview.png?v=20261126a",
+    image: "assets/products/warps/preview.png?v=20261130r21",
     tagline: {
       cs: "10 HP digitální meta-modulátor signálů (Crossfold, Ring Mod, XOR, 20-Band Vocoder + interní oscilátor).",
       en: "10 HP digital meta-modulator (Cross-folding, Ring Mod, XOR, 20-Band Vocoder + internal carrier oscillator).",
@@ -2496,8 +2618,8 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$51.85 USD (1 192 Kč) / 1 ks při 5ks sérii", "doc"),
     ],
     gallery: [
-      { src: "assets/products/warps/preview.png?v=20261126a", cap: { cs: "Čelní panel 10 HP — WARPS (DECØY DEVICES AUDIO)", en: "10 HP Front Panel — WARPS (DECØY DEVICES AUDIO)" } },
-      { src: "assets/products/warps/panel_3d.png?v=20261126a", cap: { cs: "3D náhled panelu WARPS", en: "WARPS 3D Panel Render" } },
+      { src: "assets/products/warps/preview.png?v=20261130r21", cap: { cs: "Čelní panel 10 HP — WARPS (DECØY DEVICES AUDIO)", en: "10 HP Front Panel — WARPS (DECØY DEVICES AUDIO)" } },
+      { src: "assets/products/warps/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu WARPS", en: "WARPS 3D Panel Render" } },
     ],
     related: ["rings", "braids-v50", "the-in", "clouds"],
   },
@@ -2508,7 +2630,7 @@ const PRODUCTS = {
     hp: "18 HP",
     serial: "DD-NR01 // REV 1.0",
     status: { cs: "Schéma + dual PCB + panel + 3D render", en: "Schematic + dual PCB + panel + 3D render" },
-    image: "assets/products/trigger-sequencer/preview.png?v=20261126a",
+    image: "assets/products/trigger-sequencer/preview.png?v=20261130r21",
     tagline: {
       cs: "18 HP čistě analogově-logický 3×8 / 2×8 / 1×16 krokový trigger & gate sekvencer bez mikrokontroléru.",
       en: "18 HP pure discrete/CMOS analog 3×8 / 2×8 / 1×16 step trigger & gate sequencer with zero MCU.",
@@ -2569,9 +2691,9 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$74.31 USD (1 709 Kč) / 1 ks při 5ks sérii", "doc"),
     ],
     gallery: [
-      { src: "assets/products/trigger-sequencer/preview.png?v=20261126a", cap: { cs: "Čelní panel 18 HP — NIGHT RIDER (DECØY DEVICES AUDIO)", en: "18 HP Front Panel — NIGHT RIDER (DECØY DEVICES AUDIO)" } },
-      { src: "assets/products/trigger-sequencer/panel_3d.png?v=20261126a", cap: { cs: "3D náhled přední strany panelu", en: "Front 3D Panel Render" } },
-      { src: "assets/products/trigger-sequencer/panel_3d_back.png?v=20261126a", cap: { cs: "3D náhled zadní strany se sítotiskem", en: "Back 3D Panel Render" } },
+      { src: "assets/products/trigger-sequencer/preview.png?v=20261130r21", cap: { cs: "Čelní panel 18 HP — NIGHT RIDER (DECØY DEVICES AUDIO)", en: "18 HP Front Panel — NIGHT RIDER (DECØY DEVICES AUDIO)" } },
+      { src: "assets/products/trigger-sequencer/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled přední strany panelu", en: "Front 3D Panel Render" } },
+      { src: "assets/products/trigger-sequencer/panel_3d_back.png?v=20261130r21", cap: { cs: "3D náhled zadní strany se sítotiskem", en: "Back 3D Panel Render" } },
     ],
     related: ["bass-drum", "twin-peaks", "braids-v50", "cue-frames"],
   },
@@ -2582,7 +2704,7 @@ const PRODUCTS = {
     hp: "12 HP",
     serial: "DD-AU13 // VCA-01",
     status: { cs: "Schéma + 4vrstvá PCB + SPICE + panel", en: "Schematic + 4-layer PCB + SPICE + panel" },
-    image: "assets/products/vca-1/preview.png?v=20261126a",
+    image: "assets/products/vca-1/preview.png?v=20261130r21",
     tagline: {
       cs: "12 HP duální hi-fi audio VCA na LM13700 + OPA1656 s přepínáním křivek LIN / EXP.",
       en: "12 HP dual low-distortion audio VCA on LM13700 + OPA1656 with switchable LIN / EXP response.",
@@ -2641,8 +2763,8 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$77.10 USD (1 773 Kč) / 1 ks při 5ks sérii", "doc"),
     ],
     gallery: [
-      { src: "assets/products/vca-1/preview.png?v=20261126a", cap: { cs: "Čelní panel 12 HP — VCA-1 (DECØY DEVICES AUDIO)", en: "12 HP Front Panel — VCA-1 (DECØY DEVICES AUDIO)" } },
-      { src: "assets/products/vca-1/panel_3d.png?v=20261126a", cap: { cs: "3D náhled panelu VCA-1", en: "VCA-1 3D Panel Render" } },
+      { src: "assets/products/vca-1/preview.png?v=20261130r21", cap: { cs: "Čelní panel 12 HP — VCA-1 (DECØY DEVICES AUDIO)", en: "12 HP Front Panel — VCA-1 (DECØY DEVICES AUDIO)" } },
+      { src: "assets/products/vca-1/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu VCA-1", en: "VCA-1 3D Panel Render" } },
     ],
     related: ["twin-peaks", "braids-v50", "the-out", "ssg"],
   },
@@ -2653,7 +2775,7 @@ const PRODUCTS = {
     hp: "12 HP",
     serial: "DD-AU07 // SSG-01",
     status: { cs: "Schéma + THT dual PCB + panel + BOM", en: "Schematic + THT dual PCB + panel + BOM" },
-    image: "assets/products/ssg/preview.png?v=20261126a",
+    image: "assets/products/ssg/preview.png?v=20261130r21",
     tagline: {
       cs: "12 HP analogový generátor Serge Smooth & Stepped (CGS92 // Norton LM3900 + LM13700) — 100% THT.",
       en: "12 HP analog Serge Smooth & Stepped Generator (CGS92 // Norton LM3900 + LM13700) — 100% THT build.",
@@ -2712,10 +2834,226 @@ const PRODUCTS = {
       S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$34.54 USD (794 Kč) / 1 ks (bez PCBA)", "doc"),
     ],
     gallery: [
-      { src: "assets/products/ssg/preview.png?v=20261126a", cap: { cs: "Čelní panel 12 HP — SSG (DECØY DEVICES AUDIO)", en: "12 HP Front Panel — SSG (DECØY DEVICES AUDIO)" } },
-      { src: "assets/products/ssg/panel_3d.png?v=20261126a", cap: { cs: "3D náhled panelu SSG", en: "SSG 3D Panel Render" } },
+      { src: "assets/products/ssg/preview.png?v=20261130r21", cap: { cs: "Čelní panel 12 HP — SSG (DECØY DEVICES AUDIO)", en: "12 HP Front Panel — SSG (DECØY DEVICES AUDIO)" } },
+      { src: "assets/products/ssg/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu SSG", en: "SSG 3D Panel Render" } },
     ],
     related: ["vca-1", "rings", "cue-frames", "braids-v50"],
+  },
+
+  "deck-3000": {
+    division: "AUD",
+    name: "DECK 3000",
+    hp: "34 HP",
+    serial: "DD-AU19 // REV 2.0",
+    status: { cs: "Schéma + 4L PCB (placement) + panel + simulace + firmware", en: "Schematic + 4L PCB (placement) + panel + simulations + C++17 FW" },
+    image: "assets/products/deck-3000/preview.png?v=20261130r21",
+    tagline: {
+      cs: "34 HP symetrický CDJ-style DJ media přehrávač s USB/microSD, středovým 2,8\" IPS a Eurorack Sync I/O.",
+      en: "34 HP symmetrical CDJ-style DJ media player with USB/microSD, centered 2.8\" IPS TFT & Eurorack Sync I/O.",
+    },
+    short: {
+      cs: "Samostatný klubový přehrávač inspirovaný CDJ-2000/3000 (STM32H743ZIT6 @ 480 MHz + 32 MB SDRAM + PCM5102A + AS5600 Jog). Přehrává USB/SD disky z open-source workflow (Mixxx + decoy_prep.py) i Rekordboxu a posílá CLK OUT, BAR RST, PITCH CV, CUE TRG a CAN-FD Link z horní lišty.",
+      en: "Standalone club media player inspired by CDJ-2000/3000 (STM32H743ZIT6 @ 480 MHz + 32 MB SDRAM + PCM5102A + AS5600 Jog). Plays Mixxx/open-source (.dcue/.dcan) & Pioneer Rekordbox (export.pdb/ANLZ) USB/microSD drives with top-bar CLK, BAR RST, PITCH CV, CUE TRG & CAN-FD Link.",
+    },
+    long: {
+      cs: [
+        "SYMETRICKÁ ERGONOMIE PRO LEVOU I PRAVOU STRANU: Veškeré audio a CV/Sync konektory (OUT L/R, CLK OUT, BAR RST, PITCH CV, CUE TRG, LINK) jsou soustředěny v horní liště a 2,8\" IPS displej s 38mm magnetickým jogem sedí přesně na ose modulu (CX = 86,26 mm). Modul tak funguje přirozeně po levé i pravé straně mixu.",
+        "OPEN-SOURCE REKORDBOX WORKFLOW (MIXXX + DECOY_PREP.PY): Skript tools/decoy_prep.py analyzuje hudbu z databáze Mixxx SQLite nebo složky WAV souborů a na USB flash disk či microSD vyexportuje zároveň nativní formát /DECOY/ (library.dcue + .dcan) i kompatibilní strukturu /PIONEER/rekordbox/ (export.pdb + ANLZ0000.DAT/.EXT).",
+        "HARDWAROVÁ ARCHITEKTURA & REZERVACE PAMĚTI: Jádro tvoří STM32H743ZIT6 s 32 MB 16-bit FMC SDRAM (W9825G6KH-6) pro přednačtení skladby do RAM, převodník PCM5102A + OPA2134 (±5 V, 48 kHz LPF), bezkontaktní snímač jozu AS5600 se 16× SK6812 LED prstencem a 45mm tempo fader Bourns PTA4543.",
+        "OVĚŘENO SIMULACEMI A TESTOVÁNO: Zvlnění napájení TPS563201 (19,04 mVpp), kubický varispeed resampler (SFDR 87,3 dB) i C++17 firmware (5 testovacích skupin) prošly verifikací; 4vrstvá PCB (168,52 × 109 mm) má kompletní bezkolizní placement bez tras a panel v Rev 2.1 s Twin Peaks měděným reliéfem.",
+      ],
+      en: [
+        "SYMMETRICAL LEFT/RIGHT RACK ERGONOMICS: All 7 CV/Audio/Sync jacks sit cleanly along the top bar while the 2.8\" IPS TFT and 38 mm magnetic jog wheel are dead-center (CX = 86.26 mm), making it equally natural to the left or right of MIX_900 or MIX_450.",
+        "OPEN-SOURCE MEDIA PREP (MIXXX + DECOY_PREP.PY): Built-in Python media prep reads Mixxx SQLite or WAV folders, computes BPM/beatgrids/3-band color waveforms & cues, and writes dual /DECOY/ (.dcue/.dcan) + Pioneer /PIONEER/ (export.pdb + ANLZ0000.DAT/.EXT) formats.",
+        "EMBEDDED CORE & AUDIO STAGE: STM32H743ZIT6 (480 MHz) + 32 MB W9825G6KH-6 SDRAM for zero-drop cue jumps, PCM5102A + OPA2134 ±5V output stage (fc=48 kHz LPF), AS5600 12-bit magnetic jog + 16× SK6812 ring, and Bourns PTA4543 45 mm tempo slider.",
+        "SIMULATED, FIRMWARE-VERIFIED & PLACEMENT-READY: TPS563201 ripple (19.04 mVpp), cubic resampler (87.3 dB SFDR), and C++17 firmware tests all verified; 4-layer PCB (168.52 × 109 mm) delivers 0-collision component placement ready for custom routing.",
+      ],
+    },
+    useCases: [
+      {
+        t: { cs: "Samostatný DJ deck v moduláru", en: "Standalone DJ deck inside modular" },
+        d: {
+          cs: "Vlož USB flash disk nebo microSD připravenou z Mixxx či Rekordboxu přímo zepředu panelu a hraj bez notebooku.",
+          en: "Insert USB flash or microSD from the front panel and perform standalone using Mixxx or Rekordbox libraries.",
+        },
+      },
+      {
+        t: { cs: "Clock & Reset Master pro syntezátory", en: "Master Clock & Reset for Eurorack" },
+        d: {
+          cs: "24 PPQN CLK OUT, BAR RST, CUE TRG a CAN-FD LINK udržují bicí automaty, sekvencery i Beat FX v dokonalém fázovém zámku.",
+          en: "24 PPQN CLK OUT, BAR RST, CUE TRG, and CAN-FD LINK lock external sequencers and mixer FX to the track grid.",
+        },
+      },
+    ],
+    controls: {
+      cs: [
+        "Horní I/O lišta: OUT L, OUT R, CLK OUT, BAR RST, PITCH CV, CUE TRG, LINK (CAN-FD)",
+        "Střed: 2,8\" IPS TFT displej (Waveshare 2.8\" IPS / BuyDisplay ER-TFTM028-4) + 38mm Jog Wheel",
+        "Levé křídlo: USB-A, microSD, Browse EC11, USB/SD/BACK/TAG, 8× Hot Cue (A–H), CUE, PLAY",
+        "Pravé křídlo: LINK/SYNC/MASTER/QUANT, VINYL/SLIP/MT/RNG, Loop IN/OUT/RELP/4BT, 45mm TEMPO",
+      ],
+      en: [
+        "Top I/O Bar: OUT L, OUT R, CLK OUT, BAR RST, PITCH CV, CUE TRG, LINK (CAN-FD)",
+        "Center: 2.8\" IPS TFT (Waveshare 2.8\" IPS / BuyDisplay ER-TFTM028-4) + 38 mm Jog Wheel",
+        "Left Wing: USB-A, microSD, Browse EC11, USB/SD/BACK/TAG, 8× Hot Cue pads (A–H), CUE, PLAY",
+        "Right Wing: LINK/SYNC/MASTER/QUANT, VINYL/SLIP/MT/RNG, Loop IN/OUT/RELP/4BT, 45 mm TEMPO",
+      ],
+    },
+    specs: [
+      S("Šířka / výška", "Width / height", "34 HP (172,52 × 128,50 mm) / 3U", "doc", true),
+      S("MCU & paměť", "MCU & SDRAM", "STM32H743ZIT6 (480 MHz) + 32 MB W9825G6KH-6", "doc", true),
+      S("Použitý displej", "Display module", "2,8\" IPS 320×240 SPI (waveshare.com/2.8inch-capacitive-touch-lcd.htm / buydisplay.com/ER-TFTM028-4)", "doc", true),
+      S("Audio výstup & resampler", "Audio DAC & resampler", "PCM5102A + OPA2134 (±5V) · Cubic SFDR 87,3 dB (sim)", "doc", true),
+      S("PCB & osazení", "PCB & assembly", "168,52 × 109,00 mm (4L placement-only, 0 tras) · 128 součástek, 0 ERC/DRC kolizí", "doc", true),
+      S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$88.94 USD (2 046 Kč) / 1 ks při 5ks sérii", "doc"),
+    ],
+    gallery: [
+      { src: "assets/products/deck-3000/preview.png?v=20261130r21", cap: { cs: "Čelní panel 34 HP — DECK 3000 (Rev 2.1, Twin Peaks reliéf)", en: "34 HP Front Panel — DECK 3000 (Rev 2.1, Twin Peaks relief)" } },
+      { src: "assets/products/deck-3000/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu DECK 3000", en: "DECK 3000 3D Panel Render" } },
+      { src: "assets/diagrams/deck_3000_sim_plots.svg", cap: { cs: "Simulace: TPS563201 zvlnění, LPF, SFDR a 24 PPQN jitter", en: "Simulations: TPS563201 ripple, LPF, SFDR & 24 PPQN jitter" } },
+    ],
+    related: ["mix-900", "mix-450", "the-out", "trigger-sequencer"],
+  },
+
+  "mix-900": {
+    division: "AUD",
+    name: "MIX 900",
+    hp: "42 HP",
+    serial: "DD-AU20 // REV 2.0",
+    status: { cs: "Schéma + 4L PCB (placement) + panel + simulace + firmware", en: "Schematic + 4L PCB (placement) + panel + simulations + C++17 FW" },
+    image: "assets/products/mix-900/preview.png?v=20261130r21",
+    tagline: {
+      cs: "42 HP symetrický 4kanálový klubový DJ mix (CH1+CH2 | STŘEDOVÝ OLED & FX | CH3+CH4) pro Eurorack.",
+      en: "42 HP symmetrical 4-channel club DJ mixer (CH1+CH2 | CENTER OLED & FX | CH3+CH4) for Eurorack.",
+    },
+    short: {
+      cs: "Čtyřkanálový klubový mixážní pult inspirovaný DJM-900NXS2 se středovým 1,54\" OLED (SSD1309) a horní řadou všech I/O jacků. 4× 3-band LR4 Isolator EQ (0,00000 dB plochý součet), Sound Color FX, Beat FX po CAN-FD Linku, sluchátkový TPA6120A2 a Crossfader s XF CV vstupem.",
+      en: "Four-channel club DJ mixer inspired by DJM-900NXS2 with centered 1.54\" OLED (SSD1309) and top-row I/O jacks. Phase-matched LR4 3-band Isolator EQ, Sound Color FX, Beat FX locked via CAN-FD Link, TPA6120A2 headphones & XF CV modulated crossfader.",
+    },
+    long: {
+      cs: [
+        "SYMETRICKÁ KONSTRUKCE 2 + STŘED + 2: Kanály CH1–CH2 leží nalevo a CH3–CH4 napravo od centrální sekce se středovým 1,54\" OLED displejem, dual 7-LED Master VU metry a Crossfaderem. Všech 13 jacků sedí v horní liště mimo dosah faderů.",
+        "8KANÁLOVÝ PŘEVOD & AUDIOFILNÍ ANALOGOVÁ CESTA: Čtveřice nízkošumových FET op-ampů OPA1656ID s normalizací R/M → L krmí dvojici 24-bit ADC PCM1864DBT (SAI1 TDM4). Výstup obstarává 8kanálový DAC PCM1690, THAT1646 a TPA6120A2 pro sluchátka s plynulým CUE/MIX.",
+        "FÁZOVĚ SLADĚNÝ LR4 ISOLATOR & EFEKTY: C++17 DSP jádro na STM32H743VIT6 (480 MHz) počítá 4th-order Linkwitz-Riley crossovery (250 Hz / 2500 Hz) s ověřeným rovným součtem 0,00000 dB, 4× Sound Color FX (FLT/SPC/DUB/CRSH) a Beat FX zpoždění synchronizované s DECK_3000.",
+        "COMPLETNÍ PODKLADY (PLACEMENT-ONLY): 6listové schéma (161 součástek, 0 ERC chyb), 4vrstvá deska 209,16 × 109,00 mm (0 tras, 0 kolizí) a Rev 2.1 panel s Twin Peaks reliéfem.",
+      ],
+      en: [
+        "SYMMETRICAL 2 + CENTER + 2 ARCHITECTURE: Channels CH1–CH2 on the left and CH3–CH4 on the right flank a centered 1.54\" OLED, stereo 7-LED Master VU meters, FX controls, and crossfader, with all 13 audio/CV jacks along the top edge.",
+        "HI-FI CONVERSION & HEADPHONE STAGE: Four OPA1656ID attenuator stages (R/M normalled to L for mono synth patches) feed dual PCM1864DBT ADCs (SAI1 TDM4), while PCM1690 DAC + THAT1646 balanced drivers + TPA6120A2 drive MST L/R and PHONES.",
+        "PHASE-MATCHED LR4 ISOLATOR & FX: STM32H743VIT6 @ 480 MHz executes phase-compensated LR4 crossovers (250/2500 Hz, 0.00000 dB flat sum error), Sound Color FX, Smooth/Sharp crossfader curves + XF CV, and Beat FX synced over CAN-FD Link.",
+        "PLACEMENT-ONLY PCB & REV 2.1 PANEL: 6-sheet schematic (161 parts, 0 ERC), 4-layer 209.16 × 109 mm PCB (0 tracks, 0 collisions), and 42 HP Twin Peaks copper-relief frontpanel.",
+      ],
+    },
+    useCases: [
+      {
+        t: { cs: "2× DECK_3000 + 2× Eurorack hlasy", en: "2× DECK_3000 + 2× Eurorack voices" },
+        d: {
+          cs: "Symetrická klubová sestava: levý a pravý přehrávač hrají do CH1/CH4, syntezátory a bicí do normalizovaných mono/stereo vstupů CH2/CH3.",
+          en: "Dual players flank the mixer cleanly while mono/stereo Eurorack voices patch straight into normalled CH2/CH3 strips.",
+        },
+      },
+      {
+        t: { cs: "CV modulace crossfaderu v racku", en: "CV-modulated club crossfading" },
+        d: {
+          cs: "Připoj LFO nebo sekvencer do horního vstupu XF CV a transformuj kanály A/B v rytmu nebo scratchových křivkách.",
+          en: "Patch an LFO or envelope into XF CV to morph between deck A and B automatically in Smooth or Sharp curve mode.",
+        },
+      },
+    ],
+    controls: {
+      cs: [
+        "Horní I/O: 4× (CH L + normalled R/M), MST L, MST R, PHONES, XF CV, LINK (CAN-FD)",
+        "Střed: 1,54\" OLED (BuyDisplay ER-OLEDM015-2W / Waveshare 1.54\" OLED, SSD1309 SPI)",
+        "4× Channel Strip: TRIM, HI/MID/LOW Isolator, COLOR, 5-LED VU, CUE, A/T/B, 20mm fader",
+        "Master & FX: FLT/SPC/DUB/CRSH, FX SEL EC11, BEAT-/+, DEPTH, FX ON, MST LVL, CUE/MIX, HP VOL, SHARP/SMOOTH, Crossfader",
+      ],
+      en: [
+        "Top I/O: 4× (CH L + normalled R/M), MST L, MST R, PHONES, XF CV, LINK (CAN-FD)",
+        "Center: 1.54\" OLED (BuyDisplay ER-OLEDM015-2W / Waveshare 1.54\" OLED, SSD1309 SPI)",
+        "4× Channel Strips: TRIM, HI/MID/LOW Isolator, COLOR, 5-LED VU, CUE, A/T/B, 20 mm fader",
+        "Master & FX: FLT/SPC/DUB/CRSH, FX SEL EC11, BEAT-/+, DEPTH, FX ON, MST LVL, CUE/MIX, HP VOL, SHARP/SMOOTH, Crossfader",
+      ],
+    },
+    specs: [
+      S("Šířka / výška", "Width / height", "42 HP (213,16 × 128,50 mm) / 3U", "doc", true),
+      S("DSP & převodníky", "DSP & converters", "STM32H743VIT6 + 2× PCM1864DBT + PCM1690 + 5× OPA1656ID + TPA6120A2", "doc", true),
+      S("Použitý displej", "Display module", "1,54\" OLED 128×64 SPI SSD1309 (buydisplay.com/ER-OLEDM015-2W / waveshare.com/wiki/1.54inch_OLED_Module)", "doc", true),
+      S("LR4 Isolator & EQ", "LR4 Isolator EQ", "250 Hz / 2500 Hz · Plochý součet 0,00000 dB · Kill -30,9 dB @ 1 kHz / -56 dB @ 50 Hz (sim)", "doc", true),
+      S("PCB & osazení", "PCB & assembly", "209,16 × 109,00 mm (4L placement-only, 0 tras) · 161 součástek, 0 ERC/DRC kolizí", "doc", true),
+      S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$122.21 USD (2 811 Kč) / 1 ks při 5ks sérii", "doc"),
+    ],
+    gallery: [
+      { src: "assets/products/mix-900/preview.png?v=20261130r21", cap: { cs: "Čelní panel 42 HP — MIX 900 (Rev 2.1, Twin Peaks reliéf)", en: "42 HP Front Panel — MIX 900 (Rev 2.1, Twin Peaks relief)" } },
+      { src: "assets/products/mix-900/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu MIX 900", en: "MIX 900 3D Panel Render" } },
+      { src: "assets/diagrams/mix_900_sim_plots.svg", cap: { cs: "Simulace: LR4 Isolator Bode, headroom ±10Vpp, crossfader a napájení", en: "Simulations: LR4 Isolator Bode, headroom, crossfader & rail budget" } },
+    ],
+    related: ["deck-3000", "mix-450", "the-out", "the-in"],
+  },
+
+  "mix-450": {
+    division: "AUD",
+    name: "MIX 450",
+    hp: "28 HP",
+    serial: "DD-AU21 // REV 1.0",
+    status: { cs: "Schéma + 4L PCB (placement) + panel + simulace + firmware", en: "Schematic + 4L PCB (placement) + panel + simulations + C++17 FW" },
+    image: "assets/products/mix-450/preview.png?v=20261130r21",
+    tagline: {
+      cs: "28 HP kompaktní dvoukanálový symetrický DJ mix (CH1 | STŘEDOVÝ OLED & FX | CH2).",
+      en: "28 HP compact 2-channel symmetrical club DJ mixer (CH1 | CENTER OLED & FX | CH2).",
+    },
+    short: {
+      cs: "Štíhlá 28 HP verze klubového mixu pro menší Eurorack case: plné dva stereo kanály (CH1 vlevo, CH2 vpravo) okolo centrálního 1,54\" OLED displeje, veškeré jacky v horní liště, LR4 Isolator EQ, Sound Color FX, Beat FX, TPA6120A2 sluchátka a CV crossfader.",
+      en: "Compact 28 HP battle/club mixer for portable Eurorack rigs: symmetric CH1 & CH2 strips framing a centered 1.54\" OLED, top-bar audio/CV jacks, phase-matched LR4 Isolator EQ, Sound Color FX, Beat FX, TPA6120A2 headphones & CV-controlled crossfader.",
+    },
+    long: {
+      cs: [
+        "1 + STŘED + 1 PRO KOMPAKTNÍ RACKY: Zachovává plnohodnotný klubový pracovní postup z MIX_900 na pouhých 28 HP (142,04 mm) — levý kanál CH1, centrální OLED s kompletní FX a master sekcí a zrcadlově pravý kanál CH2.",
+        "OPTIMALIZOVANÝ HARDWARE BEZ KOMPROMISŮ: Jeden 4kanálový ADC PCM1864DBT + 3× OPA1656ID obsluhují oba stereo vstupy s normalizací R/M → L; výstupní stupeň sdílí špičkovou kombinaci PCM1690 DAC + 2× THAT1646 + TPA6120A2.",
+        "STEJNÉ JÁDRO DSP A SYNCHRONIZACE: STM32H743VIT6 běží totožný fázově sladěný 24-bit/48 kHz LR4 engine (0,00000 dB plochý součet) s CAN-FD LINK synchronizací tempa z DECK_3000 a CV modulací crossfaderu.",
+      ],
+      en: [
+        "1 + CENTER + 1 BATTLE ERGONOMICS: Delivers full MIX_900 channel-strip feel in 28 HP (142.04 mm) — CH1 on the left, centered 1.54\" OLED + FX + crossfader in the middle, and CH2 on the right.",
+        "STREAMLINED ANALOG & CONVERSION: Single 4-ch PCM1864DBT ADC + 3× OPA1656ID handle both stereo normalled inputs while keeping the full PCM1690 + 2× THAT1646 + TPA6120A2 studio output stage.",
+        "IDENTICAL LR4 DSP & LINK SYNC: Powered by STM32H743VIT6 @ 480 MHz with 0.00000 dB flat-sum LR4 Isolator crossovers, Color FX, Beat FX, Smooth/Sharp curves & XF CV.",
+      ],
+    },
+    useCases: [
+      {
+        t: { cs: "Přenosný 84–104 HP DJ Battle Skiff", en: "Portable 84–104 HP DJ Battle Skiff" },
+        d: {
+          cs: "2× DECK_3000 (68 HP) + MIX_450 (28 HP) = 96 HP kompletní klubová sestava do jednoho 104 HP kufru s rezervou 8 HP.",
+          en: "Pair two DECK_3000 (68 HP) with MIX_450 (28 HP) for a self-contained 96 HP battle rig inside a single 104 HP case.",
+        },
+      },
+    ],
+    controls: {
+      cs: [
+        "Horní I/O: CH1 L/R, MST L, MST R, PHONES, XF CV, LINK (CAN-FD), CH2 L/R",
+        "Střed: 1,54\" OLED (BuyDisplay ER-OLEDM015-2W / Waveshare 1.54\" OLED), 2× 7-LED Master VU",
+        "2× Channel Strip: TRIM, HI/MID/LOW Isolator, COLOR, 5-LED VU, CUE, A/T/B, 20mm fader",
+        "Master & FX: FLT/SPC/DUB/CRSH, FX SEL, BEAT-/+, DEPTH, FX ON, MST LVL, CUE/MIX, HP VOL, SHARP/SMOOTH, Crossfader",
+      ],
+      en: [
+        "Top I/O: CH1 L/R, MST L, MST R, PHONES, XF CV, LINK (CAN-FD), CH2 L/R",
+        "Center: 1.54\" OLED (BuyDisplay ER-OLEDM015-2W / Waveshare 1.54\" OLED), dual 7-LED Master VU",
+        "2× Channel Strips: TRIM, HI/MID/LOW Isolator, COLOR, 5-LED VU, CUE, A/T/B, 20 mm fader",
+        "Master & FX: FLT/SPC/DUB/CRSH, FX SEL, BEAT-/+, DEPTH, FX ON, MST LVL, CUE/MIX, HP VOL, SHARP/SMOOTH, Crossfader",
+      ],
+    },
+    specs: [
+      S("Šířka / výška", "Width / height", "28 HP (142,04 × 128,50 mm) / 3U", "doc", true),
+      S("DSP & převodníky", "DSP & converters", "STM32H743VIT6 + PCM1864DBT + PCM1690 + 3× OPA1656ID + TPA6120A2", "doc", true),
+      S("Použitý displej", "Display module", "1,54\" OLED 128×64 SPI SSD1309 (buydisplay.com/ER-OLEDM015-2W / waveshare.com/wiki/1.54inch_OLED_Module)", "doc", true),
+      S("LR4 Isolator & EQ", "LR4 Isolator EQ", "250 Hz / 2500 Hz · Plochý součet 0,00000 dB · Kill -30,9 dB @ 1 kHz (sim)", "doc", true),
+      S("PCB & osazení", "PCB & assembly", "138,04 × 109,00 mm (4L placement-only, 0 tras) · 123 součástek, 0 ERC/DRC kolizí", "doc", true),
+      S("Odhadovaná cena stavby", "Est. BOM @ 5 pcs", "~$93.94 USD (2 161 Kč) / 1 ks při 5ks sérii", "doc"),
+    ],
+    gallery: [
+      { src: "assets/products/mix-450/preview.png?v=20261130r21", cap: { cs: "Čelní panel 28 HP — MIX 450 (Rev 2.1, Twin Peaks reliéf)", en: "28 HP Front Panel — MIX 450 (Rev 2.1, Twin Peaks relief)" } },
+      { src: "assets/products/mix-450/panel_3d.png?v=20261130r21", cap: { cs: "3D náhled panelu MIX 450", en: "MIX 450 3D Panel Render" } },
+      { src: "assets/diagrams/mix_450_sim_plots.svg", cap: { cs: "Simulace MIX 450: LR4 EQ & 2-ch výkonový rozpočet", en: "MIX 450 Simulations: LR4 EQ & 2-ch power rail budget" } },
+    ],
+    related: ["deck-3000", "mix-900", "the-out", "vca-1"],
   },
 };
 
@@ -3301,6 +3639,15 @@ const PRODUCT_CATALOG_META = {
     featured: true,
     isNew: true,
   },
+  "decoy-grid": {
+    category: "video",
+    categories: ["video", "audio", "light"],
+    subcategory: "midi-controllers",
+    subcategories: ["midi-controllers", "visual-instruments", "lighting-controllers", "desktop"],
+    availability: "prototype",
+    featured: true,
+    isNew: true,
+  },
   "opl3-fm": {
     category: "audio",
     categories: ["audio"],
@@ -3407,6 +3754,33 @@ const PRODUCT_CATALOG_META = {
     subcategories: ["eurorack", "synthesizers"],
     availability: "prototype",
     featured: false,
+    isNew: true,
+  },
+  "deck-3000": {
+    category: "audio",
+    categories: ["audio"],
+    subcategory: "samplers-sequencers",
+    subcategories: ["eurorack", "samplers-sequencers", "studio-equipment"],
+    availability: "prototype",
+    featured: true,
+    isNew: true,
+  },
+  "mix-900": {
+    category: "audio",
+    categories: ["audio"],
+    subcategory: "studio-equipment",
+    subcategories: ["eurorack", "studio-equipment", "audio-interfaces"],
+    availability: "prototype",
+    featured: true,
+    isNew: true,
+  },
+  "mix-450": {
+    category: "audio",
+    categories: ["audio"],
+    subcategory: "studio-equipment",
+    subcategories: ["eurorack", "studio-equipment", "audio-interfaces"],
+    availability: "prototype",
+    featured: true,
     isNew: true,
   },
 };
@@ -3557,7 +3931,7 @@ const TEATRO_HARDWARE = {
     currency: "CZK",
     availability: "prototype",
     status: { cs: "Schéma + PCB + BOM + výroba", en: "Schematic + PCB + BOM + fabrication" },
-    image: "assets/products/3d-cube/preview.png",
+    image: "assets/products/3d-cube/preview.png?v=20261130r21",
     tagline: {
       cs: "8kanálový DMX / Art-Net / sACN řadič digitálních LED na W6100-EVB-Pico2.",
       en: "8-channel DMX / Art-Net / sACN addressable LED controller on W6100-EVB-Pico2.",
@@ -3643,10 +4017,10 @@ const TEATRO_HARDWARE = {
       S("Odhad ceny BOM + PCB", "Est. BOM + PCB cost", { cs: "1 145 Kč / ks (5 ks) · 782 Kč / ks (50 ks) bez DPH", en: "1,145 CZK / pc (5 pcs) · 782 CZK / pc (50 pcs) excl. VAT" }, "doc"),
     ],
     gallery: [
-      { src: "assets/products/3d-cube/preview.png", cap: { cs: "3D perspektivní render osazeného PCB", en: "3D perspective render of assembled PCB" } },
-      { src: "assets/products/3d-cube/pcb_3d_top.png", cap: { cs: "3D pohled shora — rozložení kanálů J1–J8", en: "3D top view — J1–J8 channel layout" } },
-      { src: "assets/products/3d-cube/pcb_3d_front.png", cap: { cs: "3D čelní pohled na pojistky, kondenzátory a Pico2", en: "3D front angle — fuseholders, bulk caps & Pico2" } },
-      { src: "assets/products/3d-cube/pcb_3d_back.png", cap: { cs: "3D spodní strana — odkryté sběrnice V_LED a GND pro pocínování", en: "3D bottom view — exposed V_LED & GND tinning busbars" } },
+      { src: "assets/products/3d-cube/preview.png?v=20261130r21", cap: { cs: "3D perspektivní render osazeného PCB", en: "3D perspective render of assembled PCB" } },
+      { src: "assets/products/3d-cube/pcb_3d_top.png?v=20261130r21", cap: { cs: "3D pohled shora — rozložení kanálů J1–J8", en: "3D top view — J1–J8 channel layout" } },
+      { src: "assets/products/3d-cube/pcb_3d_front.png?v=20261130r21", cap: { cs: "3D čelní pohled na pojistky, kondenzátory a Pico2", en: "3D front angle — fuseholders, bulk caps & Pico2" } },
+      { src: "assets/products/3d-cube/pcb_3d_back.png?v=20261130r21", cap: { cs: "3D spodní strana — odkryté sběrnice V_LED a GND pro pocínování", en: "3D bottom view — exposed V_LED & GND tinning busbars" } },
       { src: "assets/products/3d-cube/pcb_layout_top.svg", cap: { cs: "2D layout PCB — horní strana (F.Cu / F.Silkscreen)", en: "2D PCB layout — top side (F.Cu / F.Silkscreen)" } },
       { src: "assets/products/3d-cube/pcb_layout_bottom.svg", cap: { cs: "2D layout PCB — spodní strana (B.Cu / B.Silkscreen)", en: "2D PCB layout — bottom side (B.Cu / B.Silkscreen)" } },
     ],
@@ -4256,7 +4630,22 @@ const TEATRO_AREAS = {
    Položka: { id, name: {cs,en}, short: {cs,en}, status: {cs,en}, url }.
    Zatím nejsou k dispozici žádná data, proto jsou seznamy prázdné (zobrazí se prázdný stav). */
 const SOFTWARE_CATALOG = {
-  decoy: { AUD: [], LUX: [], VID: [] },
+  decoy: {
+    AUD: [
+      {
+        id: "decoy-prep",
+        name: { cs: "decoy_prep.py — Open-Source Mixxx & Rekordbox USB/SD Exporter", en: "decoy_prep.py — Open-Source Mixxx & Rekordbox USB/SD Exporter" },
+        short: {
+          cs: "Python CLI nástroj pro analýzu WAV / Mixxx SQLite databází (BPM, beatgrid, Hot Cues A–H, třípásmový waveform) a duální export do formátů /DECOY/ (.dcue/.dcan) i Pioneer /PIONEER/rekordbox/ pro modul DECK_3000.",
+          en: "Python CLI tool analyzing WAV folders and Mixxx SQLite libraries (BPM, beatgrid, Hot Cues A–H, 3-band color waveform) with dual export to /DECOY/ (.dcue/.dcan) and Pioneer /PIONEER/rekordbox/ for DECK_3000.",
+        },
+        status: { cs: "Verze 1.0 (ověřeno unit testy)", en: "v1.0 (Unit-tested)" },
+        url: "../AUDIO_eurorack/DECK_3000/tools/README.md",
+      },
+    ],
+    LUX: [],
+    VID: [],
+  },
   teatro: { AUD: [], LUX: [], VID: [] },
 };
 

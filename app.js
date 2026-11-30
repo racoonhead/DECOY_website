@@ -16,7 +16,7 @@ const DIVISIONS = {
       "opl3-fm", "triple-psg", "trigger-sequencer", "cue-frames", "cube-seq",
       "vca-1", "ssg", "monobox",
     ],
-    desktop: [],
+    desktop: ["decoy-grid"],
     pedals: ["fuzz-01", "tape-glitch"],
   },
   LUX: {
@@ -29,7 +29,7 @@ const DIVISIONS = {
       en: "Controlling theatrical and concert lighting directly from a modular synthesizer. CV-to-DMX bridges, light loopers, and scene controllers.",
     },
     eurorack: ["dmx-out", "dmx-processor", "patchbay-8ch", "patchbay-16ch", "lux-core", "cue-frames"],
-    desktop: [],
+    desktop: ["decoy-grid"],
   },
   VID: {
     code: "VID // 03 — CYBER PURPLE PCB",
@@ -41,7 +41,7 @@ const DIVISIONS = {
       en: "Analog and digital video synthesis, CRT experiments, and syncing visuals with sound and stage light in cyber-purple.",
     },
     eurorack: [],
-    desktop: ["fvck-boy", "fvck-girl"],
+    desktop: ["fvck-boy", "fvck-girl", "decoy-grid"],
   },
 };
 

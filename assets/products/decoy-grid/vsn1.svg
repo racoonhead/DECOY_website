@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1060" width="1060" height="1060">
+  <defs>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17171c"/>
+      <stop offset="100%" stop-color="#09090c"/>
+    </linearGradient>
+    <linearGradient id="faderGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="rgbHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="1056" height="1056" rx="30" fill="url(#tileBg)" stroke="#383842" stroke-width="3"/>
+  <rect x="14" y="14" width="1032" height="1032" rx="22" fill="none" stroke="#262630" stroke-width="1.5"/>
+  <rect x="461.0" y="8" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="486.4" y="8" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="511.8" y="8" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="537.2" y="8" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="562.6" y="8" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="588.0" y="8" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <circle cx="330" cy="12" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <circle cx="730" cy="12" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <rect x="461.0" y="1044" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="486.4" y="1044" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="511.8" y="1044" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="537.2" y="1044" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="562.6" y="1044" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <rect x="588.0" y="1044" width="10" height="8" rx="2" fill="#d6b24c"/>
+  <circle cx="330" cy="1048" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <circle cx="730" cy="1048" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <rect x="8" y="461.0" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="8" y="486.4" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="8" y="511.8" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="8" y="537.2" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="8" y="562.6" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="8" y="588.0" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <circle cx="12" cy="330" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <circle cx="12" cy="730" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <rect x="1044" y="461.0" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="1044" y="486.4" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="1044" y="511.8" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="1044" y="537.2" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="1044" y="562.6" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <rect x="1044" y="588.0" width="8" height="10" rx="2" fill="#d6b24c"/>
+  <circle cx="1048" cy="330" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <circle cx="1048" cy="730" r="6" fill="#23232c" stroke="#d6b24c" stroke-width="1.4"/>
+  <circle cx="46" cy="46" r="11" fill="#0d0d11" stroke="#454552" stroke-width="2"/>
+  <line x1="41" y1="41" x2="51" y2="51" stroke="#525260" stroke-width="1.8"/>
+  <circle cx="1014" cy="46" r="11" fill="#0d0d11" stroke="#454552" stroke-width="2"/>
+  <line x1="1009" y1="41" x2="1019" y2="51" stroke="#525260" stroke-width="1.8"/>
+  <circle cx="46" cy="1014" r="11" fill="#0d0d11" stroke="#454552" stroke-width="2"/>
+  <line x1="41" y1="1009" x2="51" y2="1019" stroke="#525260" stroke-width="1.8"/>
+  <circle cx="1014" cy="1014" r="11" fill="#0d0d11" stroke="#454552" stroke-width="2"/>
+  <line x1="1009" y1="1009" x2="1019" y2="1019" stroke="#525260" stroke-width="1.8"/>
+  <text x="78" y="64" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="34" font-weight="700" fill="#f2f2ec" letter-spacing="2">DECØY // VSN1</text>
+  <text x="982" y="62" text-anchor="end" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#22d3ee">VISUAL HUD</text>
+  <line x1="78" y1="78" x2="982" y2="78" stroke="#2c2c38" stroke-width="1.5"/>
+  <line x1="78" y1="992" x2="982" y2="992" stroke="#2c2c38" stroke-width="1.5"/>
+  <text x="78" y="1018" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="15" fill="#8d8d9b">DD-GR07 // 320×240 IPS + JOG + 8× HALL</text>
+  <text x="982" y="1018" text-anchor="end" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="15" fill="#8d8d9b">106 × 106 MM · MAG-MESH</text>
+  <rect x="92" y="138" width="440" height="330" rx="14" fill="#06070c" stroke="#22d3ee" stroke-width="3"/>
+  <text x="118" y="182" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="22" font-weight="700" fill="#22d3ee">DECOY_GRID // VSN1</text>
+  <text x="118" y="214" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">PAGE 01  MESH: 7 NODES OK</text>
+  <rect x="122" y="355" width="66" height="55" rx="4" fill="#22d3ee" opacity="0.85"/>
+  <rect x="116" y="492" width="64" height="36" rx="6" fill="#181822" stroke="#7c7c92" stroke-width="2"/>
+  <rect x="220" y="318" width="66" height="92" rx="4" fill="#c084fc" opacity="0.85"/>
+  <rect x="224" y="492" width="64" height="36" rx="6" fill="#181822" stroke="#7c7c92" stroke-width="2"/>
+  <rect x="318" y="281" width="66" height="129" rx="4" fill="#22d3ee" opacity="0.85"/>
+  <rect x="332" y="492" width="64" height="36" rx="6" fill="#181822" stroke="#7c7c92" stroke-width="2"/>
+  <rect x="416" y="334" width="66" height="76" rx="4" fill="#c084fc" opacity="0.85"/>
+  <rect x="440" y="492" width="64" height="36" rx="6" fill="#181822" stroke="#7c7c92" stroke-width="2"/>
+  <circle cx="780" cy="325" r="160" fill="url(#rgbHalo)" opacity="0.5"/>
+  <circle cx="780" cy="325" r="138" fill="#0c0c10" stroke="#f2f2ec" stroke-width="3.2"/>
+  <circle cx="780" cy="325" r="114" fill="#16161d" stroke="#c084fc" stroke-width="2.2" stroke-dasharray="10 8"/>
+  <circle cx="780" cy="325" r="36" fill="#0e0e13" stroke="#525264" stroke-width="2"/>
+  <circle cx="868" cy="325" r="14" fill="#09090d" stroke="#c084fc" stroke-width="2.5"/>
+  <rect x="127" y="607" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="139" y="619" width="112" height="112" rx="12" fill="#121218" stroke="#c8c8d4" stroke-width="3"/>
+  <rect x="155" y="635" width="80" height="80" rx="8" fill="#1a1a23" stroke="#22d3ee" stroke-width="2" opacity="0.9"/>
+  <text x="195" y="681" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V1</text>
+  <rect x="350" y="607" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="362" y="619" width="112" height="112" rx="12" fill="#241638" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="378" y="635" width="80" height="80" rx="8" fill="#1a1a23" stroke="#22d3ee" stroke-width="2" opacity="0.9"/>
+  <text x="418" y="681" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V2</text>
+  <rect x="574" y="607" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="586" y="619" width="112" height="112" rx="12" fill="#241638" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="602" y="635" width="80" height="80" rx="8" fill="#1a1a23" stroke="#22d3ee" stroke-width="2" opacity="0.9"/>
+  <text x="642" y="681" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V3</text>
+  <rect x="797" y="607" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="809" y="619" width="112" height="112" rx="12" fill="#121218" stroke="#c8c8d4" stroke-width="3"/>
+  <rect x="825" y="635" width="80" height="80" rx="8" fill="#1a1a23" stroke="#22d3ee" stroke-width="2" opacity="0.9"/>
+  <text x="865" y="681" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V4</text>
+  <rect x="127" y="787" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="139" y="799" width="112" height="112" rx="12" fill="#121218" stroke="#c8c8d4" stroke-width="3"/>
+  <rect x="155" y="815" width="80" height="80" rx="8" fill="#1a1a23" stroke="#fbbf24" stroke-width="2" opacity="0.9"/>
+  <text x="195" y="861" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V5</text>
+  <rect x="350" y="787" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="362" y="799" width="112" height="112" rx="12" fill="#121218" stroke="#c8c8d4" stroke-width="3"/>
+  <rect x="378" y="815" width="80" height="80" rx="8" fill="#1a1a23" stroke="#fbbf24" stroke-width="2" opacity="0.9"/>
+  <text x="418" y="861" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V6</text>
+  <rect x="574" y="787" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="586" y="799" width="112" height="112" rx="12" fill="#121218" stroke="#c8c8d4" stroke-width="3"/>
+  <rect x="602" y="815" width="80" height="80" rx="8" fill="#1a1a23" stroke="#fbbf24" stroke-width="2" opacity="0.9"/>
+  <text x="642" y="861" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V7</text>
+  <rect x="797" y="787" width="136" height="136" rx="16" fill="url(#rgbHalo)" opacity="0.45"/>
+  <rect x="809" y="799" width="112" height="112" rx="12" fill="#121218" stroke="#c8c8d4" stroke-width="3"/>
+  <rect x="825" y="815" width="80" height="80" rx="8" fill="#1a1a23" stroke="#fbbf24" stroke-width="2" opacity="0.9"/>
+  <text x="865" y="861" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" fill="#f2f2ec">V8</text>
+</svg>
