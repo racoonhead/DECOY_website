@@ -11,7 +11,7 @@ const DIVISIONS = {
       en: "Instruments for getting sound in and out of the rack, experimental stompboxes, audio notes, and live performances.",
     },
     eurorack: [
-      "the-in", "the-out", "elements-v04",
+      "the-in", "the-out", "deck-3000", "mix-900", "mix-450", "elements-v04",
       "twin-peaks", "braids-v50", "bass-drum", "clouds", "rings", "warps",
       "opl3-fm", "triple-psg", "trigger-sequencer", "cue-frames", "cube-seq",
       "vca-1", "ssg", "monobox",
